@@ -4,7 +4,7 @@
 -->
 
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=12,15,18,22,25&height=200&section=header&text=Shashank%20Pandya&fontSize=56&fontColor=ffffff&fontAlignY=36&desc=Full-Stack%20Developer%20%C2%B7%20GenAI%20Engineer%20%C2%B7%20IIT%20Kharagpur&descSize=18&descAlignY=56&descColor=ffffff" width="100%" alt="Shashank Pandya" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=12,15,18,22,25&height=200&section=header&text=Shashank%20Pandya&fontSize=56&fontColor=ffffff&fontAlignY=36&desc=Software%20Engineer%20%C2%B7%20GenAI%20Engineer%20%C2%B7%20IIT%20Kharagpur&descSize=18&descAlignY=56&descColor=ffffff" width="100%" alt="Shashank Pandya" />
 
 <!--
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&duration=3000&pause=1000&color=A78BFA&center=true&vCenter=true&width=620&lines=Event-driven+backends+with+Node.js+%26+Python;Serverless+GenAI+on+AWS+Bedrock;Smart+contracts+in+Solidity;Codeforces+Specialist+%C2%B7+CodeChef+3%E2%98%85" alt="Typing SVG" />
